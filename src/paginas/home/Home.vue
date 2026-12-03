@@ -87,7 +87,7 @@ const {totalFavoritos} = storeToRefs(favoritosStore);
 
              <Button variant="outline"
               class="mr-2 bg-cyan-400 text-white border-2 border-black md:py-5 md:px-6 md:text-lg">
-        <RouterLink to="/batman">Batman</RouterLink>
+        <RouterLink to="/canvas">Canvas</RouterLink>
       </Button>
       <Button variant="outline"
               class="mr-2 bg-cyan-400 text-white border-2 border-black md:py-5 md:px-6 md:text-lg">

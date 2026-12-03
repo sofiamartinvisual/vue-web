@@ -8,6 +8,7 @@ import Circa from "@/paginas/Simpsons/Circa.vue";
 import Collectione from "@/paginas/Simpsons/Collectione.vue";
 import Character from "@/paginas/Simpsons/Character.vue";
 import Layout from "@/paginas/Simpsons/Layout.vue";
+import Canvas from '@/paginas/canvas/canvas.vue'
 
 
 export const router = createRouter ({
@@ -18,6 +19,11 @@ export const router = createRouter ({
             path: "/Home",
             name: "Home",
             component: Home
+        },
+        {
+            path: "/Canvas",
+            name: "Canvas",
+            component: Canvas
         },
         {
             path: "/batman",

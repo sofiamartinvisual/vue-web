@@ -1,10 +1,7 @@
 
 <script setup lang="ts">
-import {ref} from 'vue';
 import Logosimpsons from '@/components/logosimpsons.vue';
 import { Button } from '@/components/ui/button';
-
-const imagoCirca = ref<string>('lisa.png');
 </script>
 
 <template>
